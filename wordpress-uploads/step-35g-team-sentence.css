@@ -1,0 +1,4 @@
+/* Step 35g: Team page, master's students sentence sits just under the Core Team cards (like the sample) */
+.elementor .elementor-widget.elementor-element-b90de4b { max-width: 780px; margin: -113px auto 100px; }
+@media (max-width: 1024px) { .elementor .elementor-widget.elementor-element-b90de4b { margin: -55px auto 64px; } }
+@media (max-width: 767px) { .elementor .elementor-widget.elementor-element-b90de4b { margin: -51px auto 48px; } }
