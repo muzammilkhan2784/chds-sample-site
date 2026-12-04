@@ -1,4 +1,4 @@
-/* CHDS website draft.
+﻿/* CHDS website draft.
    Colors: official NYU / Tandon palette. Font: Inter (the font Tandon's own website uses) until NYU Perstare is approved. */
 :root {
   --violet: #57068c;
@@ -304,3 +304,12 @@ table.alumni.no-lines th { border-bottom: 2px solid var(--violet); padding-botto
   table.alumni.no-lines th, table.alumni.no-lines td { padding: 5px 6px; }
 }
 @media (max-width: 400px) { table.alumni.no-lines th, table.alumni.no-lines td { padding: 5px 3px; overflow-wrap: anywhere; } }
+
+/* Dec 3: Key people on project pages, and photo credit under a page-head photo */
+.prose ul.key-people { list-style: none; padding: 0; margin: 0.8em 0 1.2em; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px 28px; }
+.key-people li { margin: 0; line-height: 1.35; }
+.key-people a, .key-people .kp-name { font-weight: 600; }
+.key-people .kp-role { display: block; font-size: .9rem; color: var(--muted); margin-top: 2px; }
+.key-more { font-size: .95rem; }
+.photo-credit { font-size: .8rem; color: var(--muted); margin: 10px 0 0; }
+.photo-credit a { color: inherit; }
