@@ -1,0 +1,2 @@
+/* Step 37d: Student Opportunities > Workshops tab, subheadings smaller than the workshop names (like the sample) */
+.elementor-widget-tabs .elementor-tab-content h3 { font-size: 1.3rem; font-weight: 500; line-height: 1.3; color: #57068c; margin: 1.4em 0 0.5em; }
