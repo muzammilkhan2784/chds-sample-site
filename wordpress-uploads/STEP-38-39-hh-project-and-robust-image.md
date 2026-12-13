@@ -1,9 +1,9 @@
-# Step 38: Add the NYC Health + Hospitals project
+﻿# Step 38: Add the NYC Health + Hospitals project
 
 The new project is a regular post, like the E-Bikes post. Once it's in the right categories, it appears on its own as the first card on Our Work and on the Stakeholders page (newest first).
 
 ## 38a. Upload the photo
-1. Go to **Media > Add New Media File** and upload `nyc-hh-bellevue.jpg` (1200 × 800).
+1. Go to **Media > Add New Media File** and upload `nyc-hh-bellevue.jpg` (1200 Ã— 800).
 2. Click the uploaded image and fill in:
    - **Alternative Text:** `Bellevue Hospital in Manhattan, part of NYC Health + Hospitals, seen from across First Avenue`
    - **Title:** `NYC H+H Bellevue`
@@ -31,14 +31,14 @@ The new project is a regular post, like the E-Bikes post. Once it's in the right
    - **Slug:** WordPress fills in `responsible-ai-for-safety-net-health-systems`. Leave it as is.
 6. Click **Publish**, then **Publish** again.
 
-Sizing and alignment: nothing to set. The theme shows the featured image whole, at full card width (about 555 × 370 on desktop and 335 × 223 on a phone), and at the top of the project page.
+Sizing and alignment: nothing to set. The theme shows the featured image whole, at full card width (about 555 Ã— 370 on desktop and 335 Ã— 223 on a phone), and at the top of the project page.
 
 # Step 39: Replace the Robust AI photo
 
 Dr. Chunara asked for an image related to the work instead of the stock classroom photo. The new image is Figure 1 of the Center's own ACL 2026 paper (Miao Zhang, Kelly Chen, Md Mehrab Tanjim, Rumi Chunara). It shows the problem the project tackles: the same question gets a correct answer for one user and a misleading one for another, depending on the identity they mention. ACL papers are released under CC BY 4.0, so all it needs is a credit line.
 
 ## 39a. Upload the figure
-1. Go to **Media > Add New Media File** and upload `robust-ai-identity-figure.png` (1200 × 800).
+1. Go to **Media > Add New Media File** and upload `robust-ai-identity-figure.png` (1200 Ã— 800).
 2. **Alternative Text:** `Diagram from the Center's ACL 2026 paper: the same question gets a correct answer for a full-time worker and a misleading one for an unemployed user, and a three-stage approach keeps answers accurate regardless of identity`
 3. **Title:** `Robust AI identity figure`
 
@@ -55,7 +55,7 @@ Dr. Chunara asked for an image related to the work instead of the stock classroo
 
    Exit the code editor and click **Save** (or **Update**).
 
-Do not delete the classroom photo from the Media Library. It is still used elsewhere on the site.
+Leave the classroom photo in the Media Library. Other pages may use it.
 
 ## 39c. Purge and check
 1. Go to **SiteGround > Caching** (or the SG Optimizer bar) and click **Purge SG Cache**.
