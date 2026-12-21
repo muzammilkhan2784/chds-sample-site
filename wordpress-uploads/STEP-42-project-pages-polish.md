@@ -1,15 +1,20 @@
-# Step 42: Project pages polish (funders, titles, line length)
+# Step 42: Project pages polish (centred column, funders, titles)
 
-The project pages now look consistent and finished. Before this, the funder logos sat small and left-aligned, each a different size, some not linked, and Smart Community had a Funders heading with no logo. The NSF CAREER title ran 7 lines.
+## Update Dec 22: centre everything, take the box off Funders
+You already did 42a to 42c, so only the CSS changes. Nothing to redo in the posts.
 
-**What changes**
-- **Funders:** one light-violet band at the end of each page, with the heading centred and each logo in an equal white tile (220 x 112 on desktop, two per row on phones). Every logo links to its funder.
-- **Project titles:** 42px instead of 48px on desktop, with lines balanced. The two very long titles (NSF CAREER, Smart Community) are 34px (26px on phones). NSF goes from 7 lines to 5.
-- **Text width:** the text column is 70 characters wide (about 750px) instead of 78 (837px), so lines are easier to read.
+1. Go to **Appearance > Customize > Additional CSS**.
+2. Find the block that starts with `/* Step 42: project pages polish` and delete it, down to the last line of that block (the `}` after the `max-height: 54px` line).
+3. Paste the new block from **42b** below in its place, then click **Publish**.
+4. Purge the SiteGround cache and tell me "check".
 
-Pages without funders (E-bikes, Robust AI, H+H) only get the title and width changes. Those come from the CSS alone.
+What it does, on all 9 project pages:
+- **Text column centred:** the text, Key people and papers now sit in the middle of the page (about 750px wide), with the same space on both sides, instead of hugging the left.
+- **Funders:** no box and no tiles. The heading and logos are centred, and every logo sits in the same 200 x 80 space so they look the same size (two per row on phones).
+- Titles stay as they were in Step 42 (42px, 34px for the two long ones).
 
-See `step-42-funders-preview.png` for how the band looks.
+See `step-42-funders-preview.png` for a full page with the new look.
+
 
 ## 42a. Upload two logos
 Go to **Media > Add New** and upload:
@@ -26,10 +31,10 @@ The NIH, NSF, Gates and Optum logos are already in Media, so there's nothing to 
 Go to **Appearance > Customize > Additional CSS**, paste this at the very end (under the Step 41 block), then click **Publish**:
 
 ```
-/* Step 42: project pages polish (funders band, line length, long titles) */
+/* Step 42 (v2): project pages polish (centred text column, plain centred funders, long titles) */
 
-/* Readable line length: about 85 characters per line instead of about 100 */
-html body.single-post .elementor-element-281b168 > .elementor-widget-container { max-width: 70ch !important; }
+/* Text column: about 85 characters wide, centred on the page */
+html body.single-post .elementor-element-281b168 > .elementor-widget-container { max-width: 70ch !important; margin: 0 auto !important; }
 
 /* Project titles: a little smaller on desktop, lines balanced so no single word sits alone */
 html body.single-post .elementor-element-3254e27 .elementor-heading-title { text-wrap: balance; }
@@ -42,24 +47,23 @@ html body.single-post .elementor-element-3254e27 .elementor-heading-title { text
   html body.single-post:is(.postid-2077, .postid-2092) .elementor-element-3254e27 .elementor-heading-title { font-size: 26px !important; line-height: 1.2 !important; }
 }
 
-/* Funders band: one tinted panel at the end of the page, logos centred in equal white tiles */
-html body.single-post .funders-band { margin: 2.8em 0 0.5em; padding: 30px 28px 32px; background: #f7f2fa; border: 1px solid #ebe1f1; border-radius: 14px; text-align: center; }
-html body.single-post .elementor-element-281b168 .funders-band h2 { margin: 0 0 20px !important; text-align: center !important; }
-html body.single-post .funder-logos { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 0; padding: 0; }
-html body.single-post .funder-logos > a { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 220px; height: 112px; padding: 20px 26px; background: #fff; border: 1px solid #ebe1f1; border-radius: 10px; transition: border-color .15s, box-shadow .15s; }
-html body.single-post .funder-logos > a:hover, html body.single-post .funder-logos > a:focus-visible { border-color: #8900e1; box-shadow: 0 2px 10px rgba(87, 6, 140, .10); }
+/* Funders: no box, heading and logos centred, every logo in the same size slot */
+html body.single-post .funders-band { margin: 2.6em 0 0.5em; padding: 0; background: none; border: 0; border-radius: 0; text-align: center; }
+html body.single-post .elementor-element-281b168 .funders-band h2 { margin: 0 0 22px !important; text-align: center !important; }
+html body.single-post .funder-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px 48px; margin: 0; padding: 0; }
+html body.single-post .funder-logos > a { display: flex; align-items: center; justify-content: center; width: 200px; height: 80px; padding: 0; background: none; border: 0; border-radius: 0; box-shadow: none; transition: opacity .15s; }
+html body.single-post .funder-logos > a:hover, html body.single-post .funder-logos > a:focus-visible { opacity: .75; border: 0; box-shadow: none; }
 html body.single-post .elementor-element-281b168 .funder-logos img { display: block !important; width: auto !important; height: auto !important; max-width: 100% !important; max-height: 72px !important; margin: 0 !important; object-fit: contain; border-radius: 0 !important; }
 html body.single-post .elementor-element-281b168 .funders-band .funder-note { margin: 18px 0 0 !important; font-size: 15px !important; text-align: center !important; }
 @media (max-width: 600px) {
-  html body.single-post .funders-band { padding: 22px 14px 24px; }
-  html body.single-post .funder-logos { gap: 10px; }
-  html body.single-post .funder-logos > a { width: calc(50% - 5px); height: 86px; padding: 14px 16px; }
-  html body.single-post .elementor-element-281b168 .funder-logos img { max-height: 54px !important; }
+  html body.single-post .funder-logos { gap: 16px 24px; }
+  html body.single-post .funder-logos > a { width: calc(50% - 12px); height: 64px; }
+  html body.single-post .elementor-element-281b168 .funder-logos img { max-height: 56px !important; }
 }
 ```
 
 ## 42c. Replace the Funders section on six posts
-Alignment and sizing: nothing to set in the editor. The CSS centres the band and sizes the tiles.
+Alignment and sizing: nothing to set in the editor. The CSS centres the heading and logos and sizes them.
 
 For each post, open it the way shown, remove the old Funders heading and logos, and paste the block in the same place. Then click **Update**.
 

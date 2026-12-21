@@ -314,19 +314,18 @@ table.alumni.no-lines th { border-bottom: 2px solid var(--violet); padding-botto
 .photo-credit { font-size: .8rem; color: var(--muted); margin: 10px 0 0; }
 .photo-credit a { color: inherit; }
 
-/* Dec 22 (Step 42): funders band, balanced project titles */
+/* Dec 22 (Step 42 v2): centred text column, plain centred funders, balanced project titles */
 .page-head h1 { text-wrap: balance; font-size: clamp(2rem, 3.3vw, 2.625rem); line-height: 1.15; }
 .page-head h1.long-title { font-size: clamp(1.625rem, 2.7vw, 2.125rem); line-height: 1.2; }
-.funders-band { margin: 2.8em 0 .5em; padding: 30px 28px 32px; background: #f7f2fa; border: 1px solid #ebe1f1; border-radius: 14px; text-align: center; }
-.prose .funders-band h2 { margin: 0 0 20px; text-align: center; }
-.funder-logos { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
-.funder-logos > a { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 220px; height: 112px; padding: 20px 26px; background: #fff; border: 1px solid #ebe1f1; border-radius: 10px; transition: border-color .15s, box-shadow .15s; }
-.funder-logos > a:hover, .funder-logos > a:focus-visible { border-color: #8900e1; box-shadow: 0 2px 10px rgba(87, 6, 140, .10); }
+.funders-band { margin: 2.6em 0 .5em; text-align: center; }
+.prose .funders-band h2 { margin: 0 0 22px; text-align: center; }
+.funder-logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px 48px; }
+.funder-logos > a { display: flex; align-items: center; justify-content: center; width: 200px; height: 80px; transition: opacity .15s; }
+.funder-logos > a:hover, .funder-logos > a:focus-visible { opacity: .75; }
 .funder-logos img { display: block; width: auto; height: auto; max-width: 100%; max-height: 72px; object-fit: contain; }
 .funders-band .funder-note { margin: 18px 0 0; font-size: .95rem; }
 @media (max-width: 600px) {
-  .funders-band { padding: 22px 14px 24px; }
-  .funder-logos { gap: 10px; }
-  .funder-logos > a { width: calc(50% - 5px); height: 86px; padding: 14px 16px; }
-  .funder-logos img { max-height: 54px; }
+  .funder-logos { gap: 16px 24px; }
+  .funder-logos > a { width: calc(50% - 12px); height: 64px; }
+  .funder-logos img { max-height: 56px; }
 }
