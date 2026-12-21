@@ -1,0 +1,7 @@
+/* Step 41: Key people list on project pages (like the sample) */
+html body ul.key-people.key-people { list-style: none !important; padding: 0 !important; margin: 0.8em 0 1.6em !important; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px 28px; }
+html body ul.key-people.key-people li { list-style: none !important; margin: 0 !important; padding: 0 !important; line-height: 1.35 !important; }
+html body ul.key-people.key-people li::before { content: none !important; }
+ul.key-people a, ul.key-people .kp-name { font-weight: 600; }
+ul.key-people .kp-role { display: block; font-size: 0.9rem; color: #6b6b6b; margin-top: 2px; }
+.key-more { font-size: 0.95rem; }
